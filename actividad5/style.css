@@ -1,0 +1,27 @@
+/* Colores y tipografía del refugio */
+:root {
+  --color-primario: #175c52;
+  --color-secundario: #334e68;
+  --color-exito: #276738;
+  --color-error: #a12b2b;
+  --color-advertencia: #805300;
+  --color-fondo: #f6f8f5;
+  --color-texto: #20332f;
+  --fuente-base: Arial, Helvetica, sans-serif;
+}
+
+/* El ancho de cada elemento incluye su relleno y su borde */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Estilos compartidos por toda la página */
+body {
+  margin: 0;
+  font-family: var(--fuente-base);
+  line-height: 1.5;
+  color: var(--color-texto);
+  background-color: var(--color-fondo);
+}
