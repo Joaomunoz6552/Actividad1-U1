@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Biblioteca de componentes | Huellas de Esperanza</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Refugio Huellas de Esperanza – Ancón</h1>
+    <p>Biblioteca de componentes para el sistema de rescates.</p>
+
+    <!-- Cada boton combina la clase comun con su variante de color. -->
+    <section aria-labelledby="titulo-botones">
+      <h2 id="titulo-botones">Botones</h2>
+      <button type="button" class="boton boton-primario">Registrar rescate</button>
+      <button type="button" class="boton boton-secundario">Ver ficha</button>
+      <button type="button" class="boton boton-peligro">Eliminar registro</button>
+    </section>
+  
+  <section aria-labelledby="titulo-formulario">
+  <h2 id="titulo-formulario">Datos del rescate</h2>
+
+  <form class="formulario-demo">
+    <div class="grupo-campo">
+      <label for="nombre-animal">Nombre del animal</label>
+      <input type="text" id="nombre-animal" name="nombre">
+    </div>
+
+    <div class="grupo-campo">
+      <label for="urgencia">Urgencia del caso</label>
+      <select id="urgencia" name="urgencia">
+        <option value="">Selecciona la urgencia</option>
+        <option value="alta">Alta</option>
+        <option value="media">Media</option>
+        <option value="baja">Baja</option>
+      </select>
+    </div>
+        </form>
+    </section>
+
+    <!-- Fichas de los animales del refugio -->
+    <section aria-labelledby="titulo-animales">
+      <h2 id="titulo-animales">Animales en seguimiento</h2>
+
+      <div class="lista-animales">
+        <article class="tarjeta-animal">
+          <h3>Luna</h3>
+          <p><strong>Especie:</strong> Perro</p>
+          <p><strong>Estado:</strong> En recuperación</p>
+        </article>
+
+        <article class="tarjeta-animal">
+          <h3>Milo</h3>
+          <p><strong>Especie:</strong> Gato</p>
+          <p><strong>Estado:</strong> Disponible para adopción</p>
+        </article>
+      </div>
+    </section>
+  
+      <!-- Etiquetas reutilizables para indicar la urgencia de un rescate -->
+    <section aria-labelledby="titulo-urgencias">
+      <h2 id="titulo-urgencias">Urgencia de los casos</h2>
+      <span class="etiqueta urgencia-alta">Alta</span>
+      <span class="etiqueta urgencia-media">Media</span>
+      <span class="etiqueta urgencia-baja">Baja</span>
+    </section>
+  </main>
+</body>
+</html>
