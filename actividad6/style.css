@@ -263,3 +263,37 @@ h1, h2 {
     grid-column: 1 / -1;
     justify-self: start;
 }
+
+/* Tabla de rescates */
+.tabla-rescates {
+    overflow-x: auto;
+    border-radius: 0.75rem;
+    box-shadow: 0 3px 10px rgb(32 51 47 / 15%);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+caption {
+    padding: 1rem;
+    font-weight: bold;
+    background-color: white;
+}
+
+thead {
+    background-color: var(--color-primario);
+    color: white;
+}
+
+th, td {
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 1px solid #d5dfda;
+}
+
+tbody tr:hover {
+    background-color: #e5f1ed;
+}

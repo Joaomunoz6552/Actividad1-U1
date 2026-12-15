@@ -44,81 +44,86 @@
         <section>
             <h2>Listado de casos</h2>
 
-            <table>
-                <caption>Resumen de rescates registrados</caption>
+            <div class="tabla-rescates">
+                <table>
+                    <caption>Resumen de rescates registrados</caption>
 
-                <thead>
-                    <tr>
-                        <th scope="col">Código</th>
-                        <th scope="col">Nombre del animal</th>
-                        <th scope="col">Categoría</th>
-                        <th scope="col">Urgencia</th>
-                        <th scope="col">Fecha de rescate</th>
-                        <th scope="col">Estado</th>
-                    </tr>
-                </thead>
+                    <thead>
+                        <tr>
+                            <th scope="col">Código</th>
+                            <th scope="col">Nombre del animal</th>
+                            <th scope="col">Categoría</th>
+                            <th scope="col">Urgencia</th>
+                            <th scope="col">Fecha de rescate</th>
+                            <th scope="col">Estado</th>
+                        </tr>
+                    </thead>
 
-                <tbody>
-                    <tr>
-                        <th scope="row">R001</th>
-                        <td>Luna</td>
-                        <td>Perro</td>
-                        <td>Baja</td>
-                        <td>2026-10-15</td>
-                        <td>Disponible para adopción</td>
-                    </tr>
+                    <tbody>
+                        <tr>
+                            <th scope="row">R001</th>
+                            <td>Luna</td>
+                            <td>Perro</td>
+                            <td><span class="etiqueta urgencia-baja">Baja</span></td>
+                            <td>2026-10-15</td>
+                            <td>Disponible para adopción</td>
+                        </tr>
 
-                    <tr>
-                        <th scope="row">R002</th>
-                        <td>Milo</td>
-                        <td>Gato</td>
-                        <td>Alta</td>
-                        <td>2026-11-05</td>
-                        <td>En atención veterinaria</td>
-                    </tr>
+                        <tr>
+                            <th scope="row">R002</th>
+                            <td>Milo</td>
+                            <td>Gato</td>
+                            <td><span class="etiqueta urgencia-alta">Alta</span></td>
+                            <td>2026-11-05</td>
+                            <td>En atención veterinaria</td>
+                        </tr>
 
-                    <tr>
-                        <th scope="row">R003</th>
-                        <td>Max</td>
-                        <td>Perro</td>
-                        <td>Baja</td>
-                        <td>2026-11-20</td>
-                        <td>En observación</td>
-                    </tr>
-                </tbody>
-            </table>
+                        <tr>
+                            <th scope="row">R003</th>
+                            <td>Max</td>
+                            <td>Perro</td>
+                            <td><span class="etiqueta urgencia-baja">Baja</span></td>
+                            <td>2026-11-20</td>
+                            <td>En observación</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
         </section>
 
         <section>
             <h2>Descripción de los casos</h2>
+            <div class="lista-animales">
+                    <article id="caso-luna" class="tarjeta-animal">
+                        <h3>Caso de Luna R001</h3>
 
-            <article id="caso-luna">
-                <h3>Caso de Luna R001</h3>
+                    <p>
+                        Luna fue rescatada en estado crítico y ha recibido atención médica inmediata. Actualmente se encuentra en tratamiento y está disponible para adopción.
+                    </p>
+                </article>
 
-                <p>
-                    Luna fue rescatada en estado crítico y ha recibido atención médica inmediata. Actualmente se encuentra en tratamiento y está disponible para adopción.
-                </p>
-            </article>
+                <article id="caso-milo" class="tarjeta-animal">
+                    <h3>Caso de Milo R002</h3>
 
-            <article id="caso-milo">
-                <h3>Caso de Milo R002</h3>
+                    <p>
+                        Milo fue encontrado herido y ha sido llevado a nuestro refugio para recibir atención veterinaria. Su caso está registrado con urgencia médica alta.
+                    </p>
+                </article>
 
-                <p>
-                    Milo fue encontrado herido y ha sido llevado a nuestro refugio para recibir atención veterinaria. Su caso está registrado con urgencia médica alta.
-                </p>
-            </article>
+                <article id="caso-max" class="tarjeta-animal">
+                    <h3>Caso de Max R003</h3>
 
-            <article id="caso-max">
-                <h3>Caso de Max R003</h3>
-
-                <p>
-                    Max fue rescatado en buen estado, pero se encuentra bajo observación para asegurarnos de que se recupere completamente antes de ser puesto en adopción.
-                </p>
-            </article>
+                    <p>
+                        Max fue rescatado en buen estado, pero se encuentra bajo observación para asegurarnos de que se recupere completamente antes de ser puesto en adopción.
+                    </p>
+                </article>
+            </div>
         </section>
 
-        <p>
-            <a href="reportar.html">Reportar un nuevo caso</a>
+        <p class="acciones">
+            <a href="reportar.html" class="boton boton-primario">
+                Reportar un nuevo caso
+            </a>
         </p>
 
     </main>
