@@ -1,0 +1,133 @@
+/* Colores y tipografía del refugio */
+:root {
+  --color-primario: #175c52;
+  --color-secundario: #334e68;
+  --color-exito: #276738;
+  --color-error: #a12b2b;
+  --color-advertencia: #805300;
+  --color-fondo: #f6f8f5;
+  --color-texto: #20332f;
+  --fuente-base: Arial, Helvetica, sans-serif;
+}
+
+/* El ancho de cada elemento incluye su relleno y su borde */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Estilos compartidos por toda la página */
+body {
+  margin: 0;
+  font-family: var(--fuente-base);
+  line-height: 1.5;
+  color: var(--color-texto);
+  background-color: var(--color-fondo);
+}
+
+/* Estilo común de los botones */
+.boton {
+  padding: 0.7rem 1.2rem;
+  border: 2px solid transparent;
+  border-radius: 0.5rem;
+  color: white;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Variantes según la acción */
+.boton-primario { background-color: var(--color-primario); }
+.boton-secundario { background-color: var(--color-secundario); }
+.boton-peligro { background-color: var(--color-error); }
+
+/* Respuesta al pasar el puntero y al recibir el foco */
+.boton:hover {
+  filter: brightness(0.85);
+}
+
+.boton:focus {
+  outline: 3px solid var(--color-texto);
+  outline-offset: 3px;
+}
+
+/* Cada etiqueta queda encima de su campo */
+.formulario-demo {
+  display: grid;
+  gap: 1rem;
+  max-width: 32rem;
+}
+
+.grupo-campo {
+  display: grid;
+  gap: 0.35rem;
+}
+
+/* Estilo común para el campo de texto y la lista desplegable */
+.grupo-campo > :is(input, select) {
+  width: 100%;
+  padding: 0.7rem;
+  border: 1px solid var(--color-secundario);
+  border-radius: 0.5rem;
+  background-color: white;
+  color: var(--color-texto);
+  font: inherit;
+}
+
+/* El borde y la sombra identifican el campo activo */
+.grupo-campo > :is(input, select):focus {
+  border-color: var(--color-primario);
+  outline: 2px solid var(--color-primario);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 4px rgb(23 92 82 / 20%);
+}
+
+/* Distribucion adaptable de las tarjetas de animales */
+.lista-animales {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1rem;
+  padding: 1rem;
+}
+
+/* Cada ficha de animal reutiliza esta clase */
+.tarjeta-animal {
+  padding: 1.25rem;
+  background-color: #fff;
+  border: 1px solid #d5dfda;
+  border-radius: 0.75rem;
+  box-shadow: 0 3px 10px rgb(32 51 47 / 15%);
+}
+
+.tarjeta-animal > h3 {
+  margin: 0 0 0.5rem;
+  color: var(--color-primario);
+}
+
+.tarjeta-animal > p {
+  margin: 0.5rem 0;
+}
+
+/* Estilo compartido por las etiquetas de urgencia */
+.etiqueta {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 1rem;
+  color: white;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+/* Cada nivel utiliza un color de la paleta del refugio */
+.urgencia-alta {
+  background-color: var(--color-error);
+}
+
+.urgencia-media {
+  background-color: var(--color-advertencia);
+}
+
+.urgencia-baja {
+  background-color: var(--color-exito);
+}
