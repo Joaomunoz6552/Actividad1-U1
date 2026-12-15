@@ -131,3 +131,95 @@ body {
 .urgencia-baja {
   background-color: var(--color-exito);
 }
+
+/* Encabezado del refugio */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1rem 5%;
+    background-color: white;
+}
+
+header img {
+    width: 120px;
+    max-width: 100%;
+    height: auto;
+}
+
+header p {
+    margin: 0;
+    color: var(--color-primario);
+}
+
+/* Menú de navegación */
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--color-secundario);
+    font-weight: bold;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+    color: var(--color-primario);
+    text-decoration: underline;
+}
+
+/* Contenido principal */
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 2rem auto;
+}
+
+h1, h2 {
+    color: var(--color-primario);
+}
+
+/* Resumen del refugio */
+.resumen {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+.resumen div {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 0.75rem;
+    text-align: center;
+    box-shadow: 0 4px 10px rgb(32 51 47 / 10%);
+}
+
+.resumen dd {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--color-primario);
+}
+
+/* Acciones principales del refugio */
+.acciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+}
+
+.acciones .boton {
+    display: inline-block;
+    text-decoration: none;
+    text-align: center;
+}

@@ -46,29 +46,36 @@
         <section>
             <h2> Resumen del refugio</h2>
 
-            <dl>
-                <dt>Casos registrados</dt>
-                <dd>3</dd>
+            <dl class="resumen">
+                <div>
+                    <dt>Casos registrados</dt>
+                    <dd>3</dd>
+                </div>
 
-                <dt>Casos con urgencia médica alta</dt>
-                <dd>1</dd>
+                <div>
+                    <dt>Casos con urgencia médica alta</dt>
+                    <dd>1</dd>
+                </div>
 
-                <dt>Animales disponibles para adopción</dt>
-                <dd>1</dd>
+                <div>
+                    <dt>Animales disponibles para adopción</dt>
+                    <dd>1</dd>
+                </div>
             </dl>
         </section>
         
         <section>
             <h2>Acciones principales</h2>
 
-            <ul>
+            <ul class="acciones">
                 <li>
-                    <a href="reportar.html">
+                    <a href="reportar.html" class="boton boton-primario">
                         Completar un reporte de rescate
                     </a>
                 </li>
+
                 <li>
-                    <a href="rescates.html">
+                    <a href="rescates.html" class="boton boton-secundario">
                         Consultar los rescates registrados
                     </a>
                 </li>
@@ -78,43 +85,49 @@
         <section>
             <h2>Novedades del refugio</h2>
 
-            <article>
-                <h3>Luna esta disponible para adopción</h3>
+            <div class="lista-animales">
 
-                <p>
-                    Luna completó su recuperacion y espera una familia que le brinde cuidado y compañía. Si estás interesado en adoptarla.
-                </p>
+                <article class="tarjeta-animal">
+                    <h3>Luna está disponible para adopción</h3>
 
-                <a href="rescates.html#caso-luna">
-                    Consultar el caso de Luna
-                </a>
-            </article>
+                    <p>
+                        Luna completó su recuperación y espera una
+                        familia que le brinde cuidado y compañía.
+                    </p>
 
-            <article>
-                <h3>Milo recibe atención veterinaria</h3>
+                    <a href="rescates.html#caso-luna">
+                        Consultar el caso de Luna
+                    </a>
+                </article>
 
-                <p>
-                    Milo se encuentra en atencion veterinaria.
-                    Su caso esta registrado con urgencia alta.
-                </p>
+                <article class="tarjeta-animal">
+                    <h3>Milo recibe atención veterinaria</h3>
 
-                <a href="rescates.html#caso-milo">
-                    Consultar el caso de Milo
-                </a>
-            </article>
+                    <p>
+                        Milo se encuentra en atención veterinaria.
+                        Su caso está registrado con urgencia alta.
+                    </p>
 
-            <article>
-                <h3>Max se encuentra en observación</h3>
+                    <a href="rescates.html#caso-milo">
+                        Consultar el caso de Milo
+                    </a>
+                </article>
 
-                <p>
-                    Max fue rescatado en buen estado, pero se encuentra bajo observación para asegurarnos de que se recupere completamente antes de ser puesto en adopción.
-                </p>
+                <article class="tarjeta-animal">
+                    <h3>Max se encuentra en observación</h3>
 
-                <a href="rescates.html#caso-max">
-                    Consultar el caso de Max
-                </a>
-            </article>
-        </section>      
+                    <p>
+                        Max fue rescatado en buen estado y permanece
+                        en observación antes de ser puesto en adopción.
+                    </p>
+
+                    <a href="rescates.html#caso-max">
+                        Consultar el caso de Max
+                    </a>
+                </article>
+
+            </div>
+        </section>
     </main>
     
     <footer>
