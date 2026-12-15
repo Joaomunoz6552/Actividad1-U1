@@ -53,32 +53,31 @@
 
             <form action="reportar.html"
                   method="get"
-                  aria-describedby="aviso">
+                  aria-describedby="aviso"
+                  class="formulario-rescate">
 
-                  <p>
+                  <div class="grupo-campo">
                         <label for="nombre">
                             Nombre provisional o titulo del caso
                         </label>
-                        <br>
                         <input type="text" 
                             id="nombre" 
                             name="nombre"
                             maxlength="100"
                             required>
-                  </p>
+                  </div>
 
-                  <p>    
+                  <div class="grupo-campo">    
                         <label for="categoria">Categoría del animal</label>
-                        <br>
                         <select id="categoria" name="categoria" required>
                             <option value="">Seleccione una opción</option>
                             <option value="perro">Perro</option>
                             <option value="gato">Gato</option>
                             <option value="fauna-silvestre">Fauna Silvestre</option>
                         </select>
-                    </p>
+                    </div>
 
-                    <fieldset>
+                    <fieldset class="urgencia">
                         <legend>Nivel de urgencia médica</legend>
 
                         <p>
@@ -109,19 +108,21 @@
                         </p>
                     </fieldset>
 
-                    <p>
+                    <div class="grupo-campo descripcion">
                         <label for="descripcion">
-                            Descripcion del estado del animal y circunstancias del rescate
+                            Descripción del estado del animal y circunstancias del rescate
                         </label>
-                        <br>
+
                         <textarea id="descripcion"
                                     name="descripcion"
                                     rows="6"
                                     maxlength="2000"
                                     required></textarea>
-                    </p>
+                    </div>
                     
-                    <button type="submit">Enviar reporte</button>
+                    <button type="submit" class="boton boton-primario">
+                        Enviar reporte
+                    </button>
             </form>
         </section>
 
